@@ -1,64 +1,68 @@
-# Glowing Torchflower changelog
+---
+source: bb6b49a9602d63a72cc587b0afb8a3d29bb92786
+---
+
+# Список изменений
 
 [Glowing Torchflower](Home)
 
 ## [1.4.3] - 2026-12-17
 
-### Added
+### Добавлено
 
-- Forge 1.20.1 support.
+- Поддержка Forge 1.20.1.
 
 ## [1.4.2] - 2026-12-11
 
-### Added
+### Добавлено
 
-- Minecraft 26.3 and 26.4 support.
+- Поддержка Minecraft 26.3 и 26.4.
 
-### Fixed
+### Исправлено
 
-- Brightness values outside 0 - 15 are corrected when the config loads.
+- Значения яркости вне диапазона 0 - 15 исправляются при загрузке конфигурации.
 
 ## [1.4.1] - 2026-08-16
 
-### Added
+### Добавлено
 
-- Builds of the current version for Fabric 1.19.4 - 1.21.11 and 26.1, and for NeoForge 1.21 - 1.21.11 and 26.1.
+- Сборки текущей версии для Fabric 1.19.4 - 1.21.11 и 26.1, а также для NeoForge 1.21 - 1.21.11 и 26.1.
 
 ## [1.4.0] - 2026-07-04
 
-### Added
+### Добавлено
 
-- NeoForge support for Minecraft 26.2.
+- Поддержка NeoForge для Minecraft 26.2.
 
 ## [1.3.0] - 2024-12-29
 
-### Added
+### Добавлено
 
-- Minecraft 26.1 (2026-04-19) and 26.2 (2026-06-19) support.
+- Поддержка Minecraft 26.1 (2026-04-19) и 26.2 (2026-06-19).
 
-### Fixed
+### Исправлено
 
-- A game crash at start when the config file could not be read ([#6](https://github.com/NikitaCartes/Glowing-Torchflower/issues/6)).
-- With Glowing Eyeblossom installed, the config file used the wrong template ([#7](https://github.com/NikitaCartes/Glowing-Torchflower/issues/7)).
+- Падение игры при запуске, если файл конфигурации не удалось прочитать ([#6](https://github.com/NikitaCartes/Glowing-Torchflower/issues/6)).
+- Если установлен Glowing Eyeblossom, файл конфигурации использовал неверный шаблон ([#7](https://github.com/NikitaCartes/Glowing-Torchflower/issues/7)).
 
 ## [1.2.0] - 2024-11-29
 
-### Added
+### Добавлено
 
-- The config file `config/GlowingTorchflower/main.conf` to change the brightness.
+- Файл конфигурации `config/GlowingTorchflower/main.conf` для изменения яркости.
 
 ## [1.1.0] - 2024-07-02
 
-### Added
+### Добавлено
 
-- Minecraft 1.21.2 and 1.21.3 support (2024-10-27).
+- Поддержка Minecraft 1.21.2 и 1.21.3 (2024-10-27).
 
-### Fixed
+### Исправлено
 
-- Compatibility issues with Wilder Wild and Cobblemon.
+- Проблемы совместимости с Wilder Wild и Cobblemon.
 
 ## [1.0.0] - 2023-02-16
 
-### Added
+### Добавлено
 
-- First release for Fabric 1.19.4. Builds for 1.20 - 1.21 followed in 2023 and 2024.
+- Первый выпуск для Fabric 1.19.4. Сборки для 1.20 - 1.21 вышли в 2023 и 2024 годах.

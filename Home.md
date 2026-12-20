@@ -1,50 +1,49 @@
+---
+source: dc05cb5e0f25ae9434d0ab0720e3d9a3e7300ae0
+---
+
 # Glowing Torchflower
 
-<!-- site-link -->
-This wiki is also on the [wiki site](https://nikitacartes.github.io/NikitaCartesWiki/Glowing-Torchflower/) with a Russian translation.
-<!-- /site-link -->
+Заставляет факельник светиться на всех стадиях роста и в цветочном горшке.
 
-Makes the torchflower emit light at every growth stage, and while potted.
+Лучше работает, когда установлен и на сервере, и на клиенте.
 
-Works better when installed on both the server and the client.
+## Уровни света
 
-## Light levels
+| Блок                    | Уровень света |
+|-------------------------|---------------|
+| Факельник               | 12            |
+| Факельник в горшке      | 14            |
+| Культура, первая стадия | 3             |
+| Культура, вторая стадия | 7             |
+| Полностью выросшая      | 12            |
 
-| Block              | Light level |
-|--------------------|-------------|
-| Torchflower        | 12          |
-| Potted torchflower | 14          |
-| Crop, first stage  | 3           |
-| Crop, second stage | 7           |
-| Crop, fully grown  | 12          |
+## Настройки
 
-## Settings
+Файл конфигурации находится по пути `<папка игры>/config/GlowingTorchflower/main.conf`.
+Уровни света бывают от 0 до 15. Мод исправляет значения вне этого диапазона при загрузке конфигурации. Изменения применяются после перезапуска игры.
 
-The config file is at `<game directory>/config/GlowingTorchflower/main.conf`.
-Light levels range from 0 to 15. The mod corrects values outside this range
-when it loads the config. Changes apply on game restart.
+| Параметр                        | По умолчанию | Описание                                           |
+|---------------------------------|--------------|----------------------------------------------------|
+| `torchflower-brightness`        | 12           | Полностью выросший факельник и последняя стадия культуры |
+| `torchflower-pot-brightness`    | 14           | Факельник в цветочном горшке                       |
+| `torchflower-stage1-brightness` | 3            | Первая стадия роста культуры                       |
+| `torchflower-stage2-brightness` | 7            | Вторая стадия роста культуры                       |
+| `config-version`                | 1            | Внутренний параметр для миграции конфигурации. Не менять. |
 
-| Setting                         | Default | Description                                       |
-|---------------------------------|---------|---------------------------------------------------|
-| `torchflower-brightness`        | 12      | Fully grown torchflower and the final crop stage  |
-| `torchflower-pot-brightness`    | 14      | Torchflower in a flower pot                       |
-| `torchflower-stage1-brightness` | 3       | First crop growth stage                           |
-| `torchflower-stage2-brightness` | 7       | Second crop growth stage                          |
-| `config-version`                | 1       | Internal, used for config migration. Do not edit. |
-
-## Supported versions
+## Поддерживаемые версии
 
 - Fabric: 1.19.4, 1.20 - 1.21.1, 1.21.2 - 1.21.11, 26.1, 26.2+
 - NeoForge: 1.21 - 1.21.1, 1.21.2 - 1.21.11, 26.1, 26.2+
 - Forge: 1.20.1
 
-## Links
+## Ссылки
 
 - [GitHub](https://github.com/NikitaCartes/Glowing-Torchflower)
 - [Modrinth](https://modrinth.com/mod/glowing-torchflower)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/glowing-torchflower)
 - [Discord](https://discord.gg/UY4nhvUzaK)
 
-## Changelog
+## Список изменений
 
-The changelog is on a separate page: [Changelog](Changelog).
+Список изменений находится на отдельной странице: [Список изменений](Changelog).
