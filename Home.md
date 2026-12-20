@@ -1,5 +1,9 @@
 # Glowing Torchflower
 
+<!-- site-link -->
+This wiki is also on the [wiki site](https://nikitacartes.github.io/NikitaCartesWiki/Glowing-Torchflower/) with a Russian translation.
+<!-- /site-link -->
+
 Makes the torchflower emit light at every growth stage, and while potted.
 
 Works better when installed on both the server and the client.
