@@ -6,7 +6,7 @@ This wiki is also on the [wiki site](https://nikitacartes.github.io/NikitaCartes
 
 Makes the torchflower emit light at every growth stage, and while potted.
 
-Works better when installed on both the server and the client.
+The mod works better when it is installed on both the server and the client.
 
 ## Light levels
 
@@ -22,7 +22,7 @@ Works better when installed on both the server and the client.
 
 The config file is at `<game directory>/config/GlowingTorchflower/main.conf`.
 Light levels range from 0 to 15. The mod corrects values outside this range
-when it loads the config. Changes apply on game restart.
+when it loads the config. Changes take effect after a game restart.
 
 | Setting                         | Default | Description                                       |
 |---------------------------------|---------|---------------------------------------------------|
